@@ -12,12 +12,12 @@
 
 #### APIs
 
-- [PubMed API](PubMed API)
-- [Elsevier Article Metadata API](Elsevier Article Metadata API)
-- [Springer Nature API](Springer Nature API)
+- [PubMed API](PubMed-API)
+- [Elsevier Article Metadata API](Elsevier-Article-Metadata-API)
+- [Springer Nature API](Springer-Nature-API)
 - [PLOS API](Plos-API)
-- [ArXiv API](ArXiv API)
-- [IEEE Xplore API](IEEE Xplore API)
+- [ArXiv API](ArXiv-API)
+- [IEEE Xplore API](IEEE-Xplore-API)
 
 #### DBs
 
