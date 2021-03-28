@@ -168,5 +168,12 @@ http://api.plos.org/search?q=author:"Robert L. Unckless"
 
 ## Pagination
 
+
+
+```bash
+# rows: number of docs to return
+# start: index of first row to be returned, starts from 0
+
 http://api.plos.org/search?q=<query>&rows=<rows>&start=<start_row>
 http://api.plos.org/search?q=author:"Robert L. Unckless"&rows=2&start=2
+```
