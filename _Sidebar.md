@@ -12,13 +12,13 @@
 
 #### APIs
 
-- [PubMed API](research.pubmed-api.md)
-- [Elsevier Article Metadata API](research.elsevier-article-metadata-api.md)
-- [Springer Nature API](research.springer-nature-api.md)
-- [PLOS API](research.plos-api)
-- [ArXiv API](research.arxiv-api.md)
-- [IEEE Xplore API](research.ieee-xplore-api.md)
+- [PubMed API](PubMed API)
+- [Elsevier Article Metadata API](Elsevier Article Metadata API)
+- [Springer Nature API](Springer Nature API)
+- [PLOS API](Plos-API)
+- [ArXiv API](ArXiv API)
+- [IEEE Xplore API](IEEE Xplore API)
 
 #### DBs
 
-- [Neo4j](research.neo4j.md)
+- [Neo4j](Neo4j)
