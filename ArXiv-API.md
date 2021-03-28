@@ -6,20 +6,17 @@ Documented by Mehdi
 * Author ORCID not available
 * Does not use DOI natively, but sometime can find link to DOI like:
 
-    
-
-``` xml
-    <link xmlns="http://www.w3.org/2005/Atom" title="doi" href="http://dx.doi.org/10.1529/biophysj.104.047340" rel="related"/>
-    ```
+  ``` xml
+  <link xmlns="http://www.w3.org/2005/Atom" title="doi" href="http://dx.doi.org/10.1529/biophysj.104.047340" rel="related"/>
+  ```
 
     or as part of:
     
-
-``` xml
-    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">
-    10.1529/biophysj.104.047340
-    </arxiv:doi>
-    ```
+  ``` xml
+  <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">
+  10.1529/biophysj.104.047340
+  </arxiv:doi>
+  ```
 
 * Uses [Atom XML](http://arxiv.org/schemas/atom) format (no JSON)
 
