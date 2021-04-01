@@ -1,6 +1,6 @@
 ## Meeting Details
 ```
-Date: 23.04.2021
+Date: 23.03.2021
 Time: 17:00-18:00
 Location: Zoom
 ```
