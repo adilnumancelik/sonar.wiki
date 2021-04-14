@@ -21,6 +21,9 @@
 - [ArXiv API](ArXiv-API)
 - [IEEE Xplore API](IEEE-Xplore-API)
 
+#### Project 
+- [Project Architecture](https://github.com/adilnumancelik/sonar/wiki/Project-Architecture)
+
 #### DBs
 
 - [Neo4j vs ArangoDB vs OrientDb](Neo4j-vs-ArangoDB-vs-OrientDb)
