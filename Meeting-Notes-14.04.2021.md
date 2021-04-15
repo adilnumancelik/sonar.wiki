@@ -30,9 +30,9 @@ Location: Zoom
 | Item                                   | Responsible                  | Due date    |
 |----------------------------------------|------------------------------|-------------|
 |   Meet to discuss mock-ups   |     Adil, Umut, Mehdi    | 16.04.2021 |
-|   Create mock-ups  |     Adil, Umut, Mehdi    | 16.04.2021 |
-|   Start the discussion about the design  |     Adil, Umut, Mehdi    | 16.04.2021 |
-|   Look for free message queue providers  |     Adil, Umut, Mehdi    | 16.04.2021 |
+|   Create mock-ups  |     Adil, Umut, Mehdi    | 21.04.2021 |
+|   Start the discussion about the design  |     Adil, Umut, Mehdi    | 21.04.2021 |
+|   Look for free message queue providers  |     Adil, Umut, Mehdi    | 21.04.2021 |
 
 
 
