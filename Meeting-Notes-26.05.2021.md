@@ -16,7 +16,10 @@ Location: Zoom
 
 ## Agenda
 
-1. 
+1. Summary of our progress
+2. Elsevier does not let us use author API
+3. We might need to get SSH credentials for server
+4. Realistically, can we expect to finish everything in 2 weeks?
 
 
 ## Meeting Notes
