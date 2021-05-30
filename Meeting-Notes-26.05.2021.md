@@ -23,14 +23,15 @@ Location: Zoom
 
 
 ## Meeting Notes
-1. 
+1. We should try a server located in campus to use Elsevier API
 
 
 ## Actions List
 
 | Item                                   | Responsible                  | Due date    |
 |----------------------------------------|------------------------------|-------------|
-|    |       |  |
+| Try an example script to fetch data from Elsevier API from campus networs   | Suzan Üsküdarlı |  |
+| Meet again to decide and divide the workload of this week   | Adil Numan Çelik, Mehdi Saffar, Mehmet Umut Öksüz | 30.05.2021 |
 
 
 
