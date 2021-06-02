@@ -1,7 +1,7 @@
 ## Meeting Details
 
 ```
-Date: 06.02.2021
+Date: 02.06.2021
 Time: 17:00-18:00
 Location: Zoom
 ```
@@ -22,13 +22,15 @@ Location: Zoom
 
 
 ## Meeting Notes
-1. 
+1. Social network analysis metrics that we will use should be planned
+1. Now, there is nothing that prevents us to complete backend
 
 ## Actions List
 
 | Item                                   | Responsible                  | Due date    |
 |----------------------------------------|------------------------------|-------------|
-|   ||  |
+| Create fetchers and processor to complete backend's work | Adil Numan Çelik, Mehmet Umut Öksüz, Mehdi Saffar | 09.06.2021 |
+| Start on implementing/deciding graph metrics | Adil Numan Çelik, Mehmet Umut Öksüz, Mehdi Saffar | 09.06.2021 |
 
 
 
