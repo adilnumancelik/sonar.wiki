@@ -16,7 +16,9 @@ Location: Zoom
 
 ## Agenda
 
-1. Summary of our progress
+1. State of fetcher's and processor's
+2. State of the script that will run in Cmpe server
+3. State of graph visualisation
 
 
 ## Meeting Notes
