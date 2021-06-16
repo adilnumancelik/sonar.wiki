@@ -23,13 +23,17 @@ Location: Zoom
 
 
 ## Meeting Notes
-1.
+1. Article list statuses should not be phase_1, phase_2, done. They should be ready or not. We can include percentage of progress.
+2. We should add created date filter in graph.
+3. Last week we will have another meeting.
 
 ## Actions List
 
 | Item                                   | Responsible                  | Due date    |
 |----------------------------------------|------------------------------|-------------|
-|  |  |  |
+| Change article list stasues | Adil Numan Çelik, Mehdi Saffar, Mehmet Umut Öksüz | 23.06.2021 |
+| Add created date filter to graph | Adil Numan Çelik, Mehdi Saffar, Mehmet Umut Öksüz | 23.06.2021 |
+| Complete missing parts and deliver the project. | Adil Numan Çelik, Mehdi Saffar, Mehmet Umut Öksüz | 23.06.2021 |
 
 
 
